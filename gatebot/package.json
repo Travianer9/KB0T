@@ -1,0 +1,23 @@
+{
+  "name": "gatebot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Galaxy-Gate-Bot für Krypton Online mit Steuerung über Discord",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "sim": "GAME_MODE=sim node dist/index.js",
+    "test": "tsc -p tsconfig.test.json && node dist-test/test/run.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
